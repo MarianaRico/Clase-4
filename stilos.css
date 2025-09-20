@@ -1,0 +1,72 @@
+*
+{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+.tagesschrift-regular {
+  font-family: "Tagesschrift", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+
+#imgb1{
+    width: 100%;
+    margin-top: 79px;
+}
+
+#menuprincipal
+{
+    width: 100%;
+    display: flex;
+    position: absolute;
+    
+}
+.botonmenuprincipal
+{
+    width: 25%;
+    height: 80px;
+    background-color: #03318C;
+    text-align: center;
+    padding: 35px;
+    color: #2BB9D9;
+    font-weight: bold;
+    box-shadow: 5px 5px 20px 5px black;
+}
+
+#banner
+{
+   /*position: absolute*/
+}
+#galeria
+{
+    display: flex;
+    background-image: url(textura.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 100%;
+}
+#contenidovideo
+{
+    width: 40%;
+    margin-left: 5%;
+    margin-top: 60px;
+}
+#contenidoimagen
+{
+    width: 40%;
+    margin-left: 10%;
+    margin-top: 60px;
+}
+#img1
+{
+    height: 315px;
+    width: 500px;
+
+}
+#footer
+{
+    text-align: center;
+}
+
+
